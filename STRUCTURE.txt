@@ -1,0 +1,125 @@
+STRUCTURE DU PROJET - Mon Package Python
+=========================================
+
+package_python_project/
+│
+├── 📄 Fichiers de configuration
+│   ├── pyproject.toml              # Configuration Poetry et outils
+│   ├── .gitignore                  # Fichiers à ignorer par Git
+│   ├── .pre-commit-config.yaml     # Configuration pre-commit hooks
+│   └── LICENSE                     # Licence MIT
+│
+├── 📚 Documentation
+│   ├── README.md                   # Documentation principale
+│   ├── CONTRIBUTING.md             # Guide de contribution
+│   └── INSTRUCTIONS.md             # Instructions d'utilisation complètes
+│
+├── 🐍 Code source (src/)
+│   └── mon_package_python/
+│       ├── __init__.py            # Initialisation du package
+│       ├── string_ops.py          # Module opérations chaînes
+│       └── math_ops.py            # Module opérations mathématiques
+│
+├── 🧪 Tests (tests/)
+│   ├── __init__.py
+│   ├── test_string_ops.py         # Tests pour string_ops
+│   └── test_math_ops.py           # Tests pour math_ops
+│
+├── 📖 Documentation Sphinx (docs/)
+│   ├── conf.py                    # Configuration Sphinx
+│   ├── index.rst                  # Page d'accueil
+│   ├── installation.rst           # Guide d'installation
+│   ├── quickstart.rst             # Démarrage rapide
+│   ├── Makefile                   # Build de la documentation
+│   └── api/
+│       ├── modules.rst            # Référence API
+│       └── mon_package_python.rst # Documentation modules
+│
+├── 🤖 CI/CD (.github/workflows/)
+│   ├── tests.yaml                 # Tests automatisés
+│   └── sphinx_doc.yaml            # Déploiement documentation
+│
+└── ▶️ Script de démonstration
+    └── main.py                    # Fichier pour tester le package
+
+NOMBRE TOTAL DE FICHIERS : 26
+
+FONCTIONNALITÉS INCLUSES :
+==========================
+
+✅ Gestion de dépendances avec Poetry
+✅ Tests unitaires avec Pytest (>80% couverture)
+✅ Linting et formatage avec Ruff
+✅ Pre-commit hooks pour qualité du code
+✅ Documentation Sphinx avec Read the Docs theme
+✅ GitHub Actions pour CI/CD
+✅ Structure src layout (recommandée)
+✅ Type hints et docstrings complètes
+✅ Prêt pour publication sur PyPI
+✅ License MIT
+✅ README professionnel avec badges
+
+MODULES PYTHON :
+===============
+
+string_ops.py :
+  - reverse_string()      : Inverse une chaîne
+  - count_vowels()        : Compte les voyelles
+  - capitalize_words()    : Capitalise les mots
+  - remove_whitespace()   : Supprime les espaces
+  - is_palindrome()       : Vérifie si palindrome
+
+math_ops.py :
+  - factorial()           : Calcule la factorielle
+  - is_prime()            : Test de primalité
+  - fibonacci()           : Suite de Fibonacci
+  - mean()                : Calcule la moyenne
+  - median()              : Calcule la médiane
+  - gcd()                 : PGCD de deux nombres
+
+TESTS :
+======
+
+test_string_ops.py : 30 tests couvrant tous les cas
+test_math_ops.py   : 35 tests couvrant tous les cas
+
+Total : 65 tests unitaires
+
+COMMANDES ESSENTIELLES :
+========================
+
+Installation :
+  poetry install
+  poetry shell
+
+Tests :
+  poetry run pytest
+  poetry run pytest --cov
+
+Qualité du code :
+  ruff check --fix .
+  ruff format .
+
+Documentation :
+  cd docs/ && make html
+
+Build du package :
+  poetry build
+
+Publication :
+  poetry publish
+
+PROCHAINES ÉTAPES :
+==================
+
+1. Personnaliser pyproject.toml (nom, auteur, description)
+2. Modifier les modules selon vos besoins
+3. Ajouter vos propres fonctions et tests
+4. Initialiser Git et créer un dépôt GitHub
+5. Configurer GitHub Actions
+6. Construire et publier sur PyPI
+7. Partager avec la communauté !
+
+Pour plus de détails, consultez INSTRUCTIONS.md
+
+Créé avec ❤️ pour la communauté Python
