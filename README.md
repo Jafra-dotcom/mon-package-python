@@ -125,31 +125,5 @@ mon-package-python/
 └── LICENSE
 ```
 
-## 🤝 Contribution
 
-Les contributions sont les bienvenues ! Consultez [CONTRIBUTING.md](CONTRIBUTING.md) pour plus de détails.
 
-1. Fork le projet
-2. Créez votre branche (`git checkout -b feature/AmazingFeature`)
-3. Committez vos changements (`git commit -m 'Add some AmazingFeature'`)
-4. Pushez vers la branche (`git push origin feature/AmazingFeature`)
-5. Ouvrez une Pull Request
-
-## 📝 License
-
-Ce projet est sous licence MIT - voir le fichier [LICENSE](LICENSE) pour plus de détails.
-
-## 👥 Auteurs
-
-- **Votre Nom** - *Travail initial* - [username](https://github.com/username)
-
-## 🙏 Remerciements
-
-- Hi! PARIS Engineering Team pour le tutoriel original
-- La communauté Python pour les outils fantastiques
-
-## 📞 Contact
-
-- Email: votre.email@example.com
-- GitHub: [@username](https://github.com/username)
-- Documentation: [https://username.github.io/mon-package-python/](https://username.github.io/mon-package-python/)
